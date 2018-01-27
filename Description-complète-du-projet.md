@@ -13,7 +13,8 @@ L’idée du projet découle d’une discussion sur les difficultés des parents
 # Motivations et Objectifs
 
 ## Motivations :
-![](https://www.google.sn/imgres?imgurl=http%3A%2F%2Fassets.irinnews.org%2Fs3fs-public%2Fimages%2F209173.jpg&imgrefurl=http%3A%2F%2Fwww.irinnews.org%2Ffr%2Freport%2F69191%2Fs%25C3%25A9n%25C3%25A9gal-le-march%25C3%25A9-des-%25C2%25AB-librairies-par-terre%25C2%25BB&docid=DfnlhL9-DQlbCM&tbnid=OHz6ytzIqRW2aM%3A&vet=10ahUKEwifs_mXq_jYAhWMbhQKHWgLC-oQMwhMKA8wDw..i&w=250&h=188&bih=651&biw=1366&q=librairie%20par%20terre%20dakar&ved=0ahUKEwifs_mXq_jYAhWMbhQKHWgLC-oQMwhMKA8wDw&iact=mrc&uact=8)
+
+![mon image](https://www.google.sn/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwixz5nyrPjYAhXEuhQKHcniBmoQjRwIBw&url=http%3A%2F%2Fwww.irinnews.org%2Ffr%2Freport%2F69191%2Fs%25C3%25A9n%25C3%25A9gal-le-march%25C3%25A9-des-%25C2%25AB-librairies-par-terre%25C2%25BB&psig=AOvVaw1MaqeC0ym-sP1aXoumxAtk&ust=1517149161807874)
 
 
 Avec la croissance exponentielle de l’internet sur le continent africain en particulier au Sénégal, les sites de vente en ligne sont en pleine progression. Le commerce numérique propose des services adaptés aux réalités de la population africaine et à leurs besoins locaux tout en gardant les standards de qualité. Cette idée permet de contribuer au bien-être de la communauté sénégalaise, de faciliter sa condition de vie en permettant de réduire les charges de travail des parents, de faciliter les débuts des cours des élèves, de permettre les échanges entre les parents etc……

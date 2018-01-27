@@ -25,7 +25,7 @@ Avec la croissance exponentielle de l’internet sur le continent africain en pa
 
 ## Objectifs :
 
-http://agencetapage.com/wp-content/uploads/2016/02/NouvelleLegare-550x225.jpg
+![](http://agencetapage.com/wp-content/uploads/2016/02/NouvelleLegare-550x225.jpg)
 
 -créer un site web  responsive utilisable 24h sur 24 et adapté aux technologies utilisées par les populations.
 
@@ -37,12 +37,16 @@ http://agencetapage.com/wp-content/uploads/2016/02/NouvelleLegare-550x225.jpg
 
 # Cibles :
 
-![](http://1.bp.blogspot.com/_AbFOuiedY0s/R1bGkR9P7RI/AAAAAAAAAdg/TX4OmuWsQxA/s400/0312+018.jpg)  https://www.lejecos.com/photo/art/grande/8539135-13440686.jpg?v=1447868061    ![](https://cdn.senenews.com/wp-content/uploads/2013/09/etudier-au-senegal.jpg)
+![](http://1.bp.blogspot.com/_AbFOuiedY0s/R1bGkR9P7RI/AAAAAAAAAdg/TX4OmuWsQxA/s400/0312+018.jpg)  ![](https://www.lejecos.com/photo/art/grande/8539135-13440686.jpg?v=1447868061)    ![](https://cdn.senenews.com/wp-content/uploads/2013/09/etudier-au-senegal.jpg)
+
+
 -Les parents : Ils y trouveront les articles nécessaires pour les fournitures scolaires de leurs enfants et des informations sur les échanges de livres ou pour voir la liste des fournitures qu’ils désirent consulter sans trop user de leur temps. 
 
 
--Les élèves et étudiants : Ils pourront décider des genres de cahiers et outils de travail qu’il leur faut en présence de leurs parents ou non. 
+-Les élèves et étudiants : Ils pourront décider des genres de cahiers et outils de travail qu’il leur faut en présence de leurs parents ou non.
+ 
 -Les établissements scolaires : Les établissements scolaires désireux d’acheter des fournitures en grandes quantité y trouveront leurs comptes et le site leur permettra de communiquer plus facilement la listes des fournitures scolaires des élèves.
+
  -Les entreprises : elles pourront aussi trouver des fournitures de bureaux (stylos, classeurs, effaceurs, agrafeurs, feuilles blanches etc……..)
 
 # Spécifications techniques du site :

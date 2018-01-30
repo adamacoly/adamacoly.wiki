@@ -25,7 +25,7 @@ Avec la croissance exponentielle de l’internet sur le continent africain en pa
 
 ## Objectifs :
 
-![](http://agencetapage.com/wp-content/uploads/2016/02/NouvelleLegare-550x225.jpg)
+ ![](http://assets.irinnews.org/s3fs-public/images/209173.jpg)    
 
 -créer un site web  responsive utilisable 24h sur 24 et adapté aux technologies utilisées par les populations.
 
